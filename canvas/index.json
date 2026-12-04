@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "boards": [
+    {
+      "id": "97142bb7-445d-48b8-a9b8-2e46c2bfbf04",
+      "name": "Untitled"
+    }
+  ],
+  "documents": [
+    {
+      "id": "8ffe0acb-6f9c-4932-a8d2-e37bd1147b4c",
+      "title": "Diseño del prototipo"
+    }
+  ],
+  "mainDocumentId": "8ffe0acb-6f9c-4932-a8d2-e37bd1147b4c"
+}

@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "nodes": [
+    {
+      "id": "document-1d3731ef",
+      "type": "document",
+      "position": {
+        "x": 120,
+        "y": 120
+      },
+      "title": "Diseño del prototipo",
+      "data": {
+        "documentId": "8ffe0acb-6f9c-4932-a8d2-e37bd1147b4c"
+      }
+    }
+  ],
+  "edges": [],
+  "id": "97142bb7-445d-48b8-a9b8-2e46c2bfbf04"
+}
